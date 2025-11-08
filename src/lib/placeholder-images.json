@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "salad-bowl",
+      "description": "A vibrant salad in a white bowl",
+      "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2FsYWQlMjBib3dsfGVufDB8fHx8MTc2MjQ2NjU4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "salad bowl"
+    },
+    {
+      "id": "pasta-dish",
+      "description": "A plate of spaghetti with tomato sauce",
+      "imageUrl": "https://images.unsplash.com/photo-1599749011927-9a77278bfa61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwYXN0YSUyMGRpc2h8ZW58MHx8fHwxNzYyNTM5MzUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pasta dish"
+    },
+    {
+      "id": "chicken-curry",
+      "description": "A bowl of spicy chicken curry",
+      "imageUrl": "https://images.unsplash.com/photo-1627366422957-3efa9c6df0fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjaGlja2VuJTIwY3Vycnl8ZW58MHx8fHwxNzYyNTUxNTIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chicken curry"
+    },
+    {
+      "id": "veggie-tacos",
+      "description": "Three colorful vegetable tacos",
+      "imageUrl": "https://images.unsplash.com/photo-1627564803215-ad55bad5c5ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx2ZWdnaWUlMjB0YWNvc3xlbnwwfHx8fDE3NjI1ODM3NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "veggie tacos"
+    },
+    {
+      "id": "pancakes-stack",
+      "description": "A stack of pancakes with syrup and berries",
+      "imageUrl": "https://images.unsplash.com/photo-1554521948-6891dbc1cde7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwYW5jYWtlcyUyMHN0YWNrfGVufDB8fHx8MTc2MjU0OTQ3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pancakes stack"
+    },
+    {
+      "id": "avocado-toast",
+      "description": "Avocado toast with a poached egg",
+      "imageUrl": "https://images.unsplash.com/photo-1603046891726-36bfd957e0bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhdm9jYWRvJTIwdG9hc3R8ZW58MHx8fHwxNzYyNTY2NDE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "avocado toast"
+    },
+    {
+      "id": "salmon-asparagus",
+      "description": "Grilled salmon with asparagus",
+      "imageUrl": "https://images.unsplash.com/photo-1721460195314-b18fa6e64a10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzYWxtb24lMjBhc3BhcmFndXN8ZW58MHx8fHwxNzYyNTY5NzMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "salmon asparagus"
+    },
+    {
+      "id": "oatmeal-bowl",
+      "description": "A bowl of oatmeal with fresh fruit and nuts",
+      "imageUrl": "https://images.unsplash.com/photo-1667936786886-89bc32f00756?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxvYXRtZWFsJTIwYm93bHxlbnwwfHx8fDE3NjI1MDM5NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "oatmeal bowl"
+    }
+  ]
 }
